@@ -30,6 +30,20 @@ I specialize in leveraging geospatial data and machine learning techniques to un
 - [Satellite Imagery Analysis for Deforestation Detection]
 -->
 
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<!--
+<img src="https://github-readme-stats.vercel.app/api?username=gematicslab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub Statistics"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gematicslab&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages"/>
+-->
+<img src="https://streak-stats.demolab.com?user=AFurqanHassan&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak"/>
+
+</div>
+
+
 ## 📫 Get in Touch
 
 <!-- - Instagram: [[@ahmadfurqaanhassan]](https://instagram.com/ahmadfurqaanhassan?igshid=OGQ5ZDc2ODk2ZA==) -->
